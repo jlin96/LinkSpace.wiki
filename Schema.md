@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `user`
+## `users`
 
 | column name | data type | details |
 | :---: | :---: | :---: |
@@ -12,4 +12,18 @@
 | `first_name` | string | not null |
 | `last_name` | integer | not null |
 | `gender` | string | not null |
+
+## `friends`
+
+
+## `wall`
+
+
+## `newsfeed`
+
+
+## `posts`
+
+
+## `comments`
 

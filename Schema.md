@@ -8,9 +8,9 @@
 | `email` | string | not null, unique, indexed |
 | `password_digest` | integer | not null |
 | `session_token` | string | not null, unique, indexed |
-| `birthday` | integer | not null |
 | `first_name` | string | not null |
 | `last_name` | integer | not null |
+| `birthday` | integer | not null |
 | `gender` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |

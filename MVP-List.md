@@ -7,7 +7,7 @@ LinkSpace, a Facebook clone, is a social media application that allows users to 
 
 ### 2. New account creation, login, and guest demo (2 Days)
 
-   * A User can signup/login (requires birthday/email/gender)
+   * A User can create an account or login
    * Users can demo
    * Users cannot use any of the main features unless they are logged 
 
@@ -24,7 +24,7 @@ LinkSpace, a Facebook clone, is a social media application that allows users to 
 ### 5. Commenting/Posting (2 Days)
 
    * Users can post on each other's wall
-   * Users can comment on each post
+   * Users can comment on each other's post
 
 ### 6. News Feed (2 Days)
 

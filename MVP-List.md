@@ -28,6 +28,6 @@ LinkSpace, a Facebook clone, is a social media application that allows users to 
 
 ### 6. News Feed (2 Days)
 
-  * Users can see friend's post in order of most recent to oldest
+  * Users can see friends post in order of most recent to oldest
 
 ### 7. Production README (0.5 Day)

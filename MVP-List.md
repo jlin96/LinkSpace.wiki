@@ -13,9 +13,8 @@ LinkSpace, a Facebook clone, is a social media application that allows users to 
 
 ### 3. Profile (2 Days)
 
-   * Users can see their own profile
+   * Users can see their friends and their own profile 
    * Users can update their public information (birthday/email/gender)
-   * Users can only see their own friend's profile
 
 ### 4. Friending (2 Days)
 

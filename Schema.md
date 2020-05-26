@@ -17,19 +17,6 @@
    * index on `email, unique: true`
    * index on `session_token, unique: true`
 
-## `friends`
-
-| column name | data type | details |
-| :--- | :--- | :--- |
-| `id` | integer | not null, primary key |
-| `friend_one_id` | integer | not null, indexed, foreign key |
-| `friend_two_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-   * index on `friend_one_id`
-   * index on `friend_two_id`
-   * both `friend_one_id` and `friend_two_id` references `users`
-
 
 ## `friendship_request`
 

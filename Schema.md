@@ -28,8 +28,7 @@
 | `accepted` | boolean | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-   * index on `requester_id`
-   * index on `requestee_id`
+   * index on `[requester_id, requestee_id] unique: true` 
    * both `requester_id` and `requestee_id` references `users`
 
 

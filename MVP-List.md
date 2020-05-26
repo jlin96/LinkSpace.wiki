@@ -32,3 +32,16 @@ LinkSpace, a Facebook clone, is a social media application that allows users to 
 
 ### 7. Production README (0.5 Day)
 
+***
+
+### Bonus: Notification
+
+### Bonus: Likes
+
+### Bonus: Comments on a comment
+
+### Bonus: Search
+
+### Bonus: Messaging
+
+### Bonus: Pictures/albums

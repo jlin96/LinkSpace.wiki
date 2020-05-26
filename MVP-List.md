@@ -9,7 +9,7 @@ LinkSpace, a Facebook clone, is a social media application that allows users to 
 
    * A User can create an account or login
    * Users can demo
-   * Users cannot use any of the main features (posting/liking/commenting or adding friends) unless they are logged in
+   * Users cannot use any of the main features (posting/commenting or adding friends) unless they are logged in
 
 ### 3. Profile (2 Days)
 

@@ -1,1 +1,98 @@
-//
+`{
+  entities: {
+    posts: {
+      1: {
+        id: 1,
+        body: "I miss the outside",
+        authorId: 4,
+        receiverId: 0,
+        commentIds: [],
+        createdAt: "May 11 at 2:48 PM"
+      },
+      2: {
+        id: 2,
+        body: "I heard theres a new cool app called LinkSpace",
+        authorId: 5,
+        receiverId: 4,
+        commentIds: [7],
+        createdAt: "May 12 at 7:13 PM"
+      },
+      3: {
+        id: 3,
+        body: "It is really late",
+        authorId: 6,
+        receiverId: 4,
+        commentIds: [8,9],
+        createdAt: "May 21 at 12:48 AM"
+      }
+    },
+    users: {
+      4: {
+        id: 4,
+        email: "jesse@gmail.com",
+        first_name: "Jesse",
+        last_name: "Lin",
+        birthday: "1/1/2000",
+        gender: "Male",
+        friends: [5,6],
+        authoredPostIds: [1],
+        authoredCommentIds: [],       
+      },
+      5: {
+        id: 5,
+        email: "lauren@gmail.com",
+        first_name: "Lauren",
+        last_name: "Cho",
+        birthday: "12/1/1990",
+        gender: "Female",
+        friends: [4,6],
+        authoredPostIds: [2],
+        authoredCommentIds: [],       
+      },
+      6: {
+        id: 6,
+        email: "brian@gmail.com",
+        first_name: "Brian",
+        last_name: "Jones",
+        birthday: "6/6/1995",
+        gender: "Male",
+        friends: [5,6],
+        authoredPostIds: [3],
+        authoredCommentIds: [],       
+      }
+    },
+    comments: {
+      7: {
+        id: 7
+        body: "I heard my space is cooler",
+        authorId: 4,
+        postId: 2,
+        createdAt: 2h
+      },
+      8: {
+        id: 8
+        body: "No its EARLY!",
+        authorId: 5,
+        postId: 3,
+        createdAt: 18h
+      },
+      9: {
+        id: 9
+        body: "12AM is early for you??",
+        authorId: 6,
+        postId: 3,
+        createdAt: 1d
+      },
+    },
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false,
+    mode: 'light'/'dark
+  },
+  errors: {
+    loginEmail: ["The email you've entered doesn't match any account."],
+    loginPassword: ["The password you've entered is incorrect."]
+  },
+  session: { currentUserId: 1 }
+}`

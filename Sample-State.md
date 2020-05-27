@@ -9,6 +9,7 @@
                 authorId: 4,
                 receiverId: 0,
                 commentIds: [],
+                likesIds: [4],
                 createdAt: "May 11, 2:48 PM"
             },
             2: {
@@ -17,6 +18,7 @@
                 authorId: 5,
                 receiverId: 4,
                 commentIds: [7],
+                likesIds: [],
                 createdAt: "May 12, 7:13 PM"
             },
             3: {
@@ -25,6 +27,7 @@
                 authorId: 6,
                 receiverId: 4,
                 commentIds: [8,9],
+                likesIds: [5,6],
                 createdAt: "May 21, 12:48 AM"
             }
         },
@@ -69,6 +72,7 @@
                 body: "I heard my space is cooler",
                 authorId: 4,
                 postId: 2,
+                likesIds: [5],
                 createdAt: "May 20, 3:38 PM"
             },
             8: {
@@ -76,6 +80,7 @@
                 body: "No its EARLY!",
                 authorId: 5,
                 postId: 3,
+                likesIds: [],
                 createdAt: "June 15, 3:48 AM"
             },
             9: {
@@ -83,6 +88,7 @@
                 body: "12AM is early for you??",
                 authorId: 6,
                 postId: 3,
+                likesIds: [],
                 createdAt: "June 15, 8:48 AM"
             },
         },

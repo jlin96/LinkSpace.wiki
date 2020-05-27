@@ -12,6 +12,7 @@
 | `last_name` | integer | not null |
 | `birthday` | integer | not null |
 | `gender` | string | not null |
+| `bio` | string | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
    * index on `email, unique: true`

@@ -9,7 +9,7 @@
                 authorId: 4,
                 receiverId: 0,
                 commentIds: [],
-                createdAt: "May 11 at 2:48 PM"
+                createdAt: "May 11, 2:48 PM"
             },
             2: {
                 id: 2,
@@ -17,7 +17,7 @@
                 authorId: 5,
                 receiverId: 4,
                 commentIds: [7],
-                createdAt: "May 12 at 7:13 PM"
+                createdAt: "May 12, 7:13 PM"
             },
             3: {
                 id: 3,
@@ -25,7 +25,7 @@
                 authorId: 6,
                 receiverId: 4,
                 commentIds: [8,9],
-                createdAt: "May 21 at 12:48 AM"
+                createdAt: "May 21, 12:48 AM"
             }
         },
         users: {
@@ -36,7 +36,7 @@
                 last_name: "Lin",
                 birthday: "1/1/2000",
                 gender: "Male",
-                friends: [5,6],
+                friendIds: [5,6],
                 authoredPostIds: [1],
                 authoredCommentIds: [],       
             },
@@ -47,7 +47,7 @@
                 last_name: "Cho",
                 birthday: "12/1/1990",
                 gender: "Female",
-                friends: [4,6],
+                friendIds: [4,6],
                 authoredPostIds: [2],
                 authoredCommentIds: [],       
             },
@@ -58,7 +58,7 @@
                 last_name: "Jones",
                 birthday: "6/6/1995",
                 gender: "Male",
-                friends: [5,6],
+                friendIds: [4,6],
                 authoredPostIds: [3],
                 authoredCommentIds: [],       
             }
@@ -69,21 +69,21 @@
                 body: "I heard my space is cooler",
                 authorId: 4,
                 postId: 2,
-                createdAt: 2h
+                createdAt: "May 20, 3:38 PM"
             },
             8: {
                 id: 8
                 body: "No its EARLY!",
                 authorId: 5,
                 postId: 3,
-                createdAt: 18h
+                createdAt: "June 15, 3:48 AM"
             },
             9: {
                 id: 9
                 body: "12AM is early for you??",
                 authorId: 6,
                 postId: 3,
-                createdAt: 1d
+                createdAt: "June 15, 8:48 AM"
             },
         },
     },

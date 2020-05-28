@@ -30,4 +30,5 @@
   * `PATCH /api/comments/:id` - updates a comment
   * `DELETE /api/comments/:id` - deletes a comment
 
+Note: We need not need to ever get a specific comment or all comments, we will only ever need all comments related to a specific post.
 

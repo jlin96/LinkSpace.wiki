@@ -32,4 +32,4 @@
 
 Notes: 
 1) We do not need to ever get a specific comment or all comments, we will only ever need all comments related to a specific post.
-2) When we are call the nested route to `posts` index action, we are not just getting posts a user made, we are also getting posts where the user is the receiver as well (used for user's wall).
+2) When we make a request to the nested route to `posts` index action, we are not just getting posts a user made, we are also getting posts where the user is the receiver as well (used for user's wall).

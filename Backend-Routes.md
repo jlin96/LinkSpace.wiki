@@ -6,7 +6,7 @@
   * `GET /api/users` - returns a list of all users
   * `GET /api/users/:id` - returns a specific user
   * `GET /api/users/:user_id/friendship_requests` - returns a specific user friend's list
-  * `GET /api/users/:user_id/posts` - returns all post relating to a specific user (a specific user's wall)
+  * `GET /api/users/:user_id/posts` - returns all post relating to a specific user
   * `POST /api/users` - creates a new user
   * `PATCH /api/users/:id` - updates a user
 
@@ -30,5 +30,6 @@
   * `PATCH /api/comments/:id` - updates a comment
   * `DELETE /api/comments/:id` - deletes a comment
 
-Note: We need not need to ever get a specific comment or all comments, we will only ever need all comments related to a specific post.
-
+Note: 
+1) We need not need to ever get a specific comment or all comments, we will only ever need all comments related to a specific post.
+2) When we are call the nested route to `posts` index action, we are not just getting posts a user made, we are also getting posts where the user is the receiver as well (used for user's wall).

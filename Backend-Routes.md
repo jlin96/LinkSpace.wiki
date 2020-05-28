@@ -30,6 +30,6 @@
   * `PATCH /api/comments/:id` - updates a comment
   * `DELETE /api/comments/:id` - deletes a comment
 
-Note: 
+Notes: 
 1) We need not need to ever get a specific comment or all comments, we will only ever need all comments related to a specific post.
 2) When we are call the nested route to `posts` index action, we are not just getting posts a user made, we are also getting posts where the user is the receiver as well (used for user's wall).

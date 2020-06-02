@@ -99,8 +99,7 @@
         mode: 'light'/'dark
     },
     errors: {
-        loginEmail: ["The email you've entered doesn't match any account."],
-        loginPassword: ["The password you've entered is incorrect."]
+        sessionError: ["The email you've entered doesn't match any account."]
     },
     session: { currentUserId: 1 }
 }
